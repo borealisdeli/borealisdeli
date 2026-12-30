@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Borealis Deli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antic&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <div class="page-canvas page-about">
+    <div class="shooting-star"></div>
+    <!-- Top Navbar -->
+    <header class="nav">
+      <div class="nav-side">
+        <a href="index.html">HOME</a>
+        <i class="nav-line"></i>
+        <a href="products.html">PRODUCTS</a>
+        <i class="nav-line"></i>
+      </div>
+      <a class="logo" href="index.html"><img src="images/logo.png" alt="Borealis Deli"></a>
+      <div class="nav-side">
+        <i class="nav-line"></i>
+        <a href="about.html">ABOUT US</a>
+        <i class="nav-line"></i>
+        <div class="dd">
+          <button type="button" id="cb" aria-expanded="false" aria-controls="cm">CONTACT</button>
+          <div class="menu" id="cm">
+            <a href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <span class="off" aria-disabled="true">Instagram<small>Coming soon</small></span>
+            <span class="off" aria-disabled="true">TikTok<small>Coming soon</small></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="about-main">
+      <!-- Hero: ABOUT BOREALIS DELI... -->
+      <section class="about-hero">
+        <img class="about-title-img" src="images/about-title.png" alt="About Borealis Deli">
+        <p class="about-lead">
+          Born from a love for late-night cravings and the quiet magic of the northern sky,
+          Borealis Deli brings a touch of wonder to everyday indulgence. Just as the aurora
+          lights up the night with rare, unforgettable color, we believe a great dessert should
+          do the same—turning an ordinary afternoon or study break into a moment worth savoring.
+          What started as a simple passion for perfecting the classic tiramisu quickly grew into
+          a curated lineup of handcrafted treats designed to comfort, delight, and surprise
+          with every bite.
+        </p>
+      </section>
+
+      <!-- Middle Section: CRAFTED WITH CARE -->
+      <section class="about-crafted">
+        <div class="about-crafted-left">
+          <img class="about-heading-crafted" src="images/heading-crafted-care.png" alt="Crafted With Care" loading="lazy" decoding="async">
+          <div class="about-visual">
+            <img class="float" style="--d:0.2s;--r:-4deg" src="images/hero-tiramisu.png" alt="Borealis Deli Classic Tiramisu Tub" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="about-crafted-right">
+          <p>
+            Every tub and cup at Borealis Deli is layered fresh daily with quality ingredients
+            and zero shortcuts. From our espresso-soaked sponge and velvety mascarpone cream
+            to the bright, balanced flavors of Strawberry, Mango, earthy Matcha, and spiced
+            Lotus Biscoff, each recipe is thoughtfully tuned to be rich, smooth, and never
+            overly sweet. Whether you're spooning into one of our chilled tiramisu tubs or
+            sipping a freshly poured iced tiramisu latte, you can taste the care in every layer.
+          </p>
+        </div>
+      </section>
+
+      <!-- Bottom Section: A TASTE OF THE NORTHERN LIGHTS -->
+      <section class="about-taste">
+        <img class="about-heading-taste" src="images/heading-taste-lights.png" alt="A Taste of the Northern Lights" loading="lazy" decoding="async">
+        <p>
+          More than just a dessert stop, Borealis Deli is an invitation to pause, unwind, and
+          treat yourself to something a little extraordinary. We're thrilled to share our creations
+          with our community, one chilled tub and one swirled cup at a time. Thank you for making
+          us part of your sweet moments, and stay tuned, because this is only the beginning of
+          what we have in store.
+        </p>
+      </section>
+    </main>
+
+    <!-- Bottom Footer -->
+    <footer class="about-footer">
+      <img src="images/logo.png" alt="Borealis Deli" loading="lazy" decoding="async">
+      <p>&copy; 2026 Borealis Deli. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script>
+    const cb = document.getElementById('cb');
+    const cm = document.getElementById('cm');
+
+    if (cb && cm) {
+      cb.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = cm.classList.toggle('open');
+        cb.setAttribute('aria-expanded', isOpen);
+      });
+
+      document.addEventListener('click', () => {
+        cm.classList.remove('open');
+        cb.setAttribute('aria-expanded', 'false');
+      });
+    }
+  </script>
+</body>
+</html>

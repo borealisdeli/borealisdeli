@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borealis Deli | A Taste of Northern Lights</title>
+  <meta name="description" content="Handcrafted tiramisu tubs and iced tiramisu lattes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antic&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <div class="page-canvas page-home">
+    <div class="shooting-star"></div>
+    <!-- Top Navbar -->
+    <header class="nav">
+      <div class="nav-side">
+        <a href="index.html">HOME</a>
+        <i class="nav-line"></i>
+        <a href="products.html">PRODUCTS</a>
+        <i class="nav-line"></i>
+      </div>
+      <a class="logo" href="index.html"><img src="images/logo.png" alt="Borealis Deli"></a>
+      <div class="nav-side">
+        <i class="nav-line"></i>
+        <a href="about.html">ABOUT US</a>
+        <i class="nav-line"></i>
+        <div class="dd">
+          <button type="button" id="contactBtn" aria-expanded="false">CONTACT</button>
+          <div class="menu" id="contactMenu">
+            <a href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="#" class="off" aria-disabled="true">Instagram <small>Coming soon</small></a>
+            <a href="#" class="off" aria-disabled="true">TikTok <small>Coming soon</small></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero (Locked Layer Stack) -->
+      <section class="hero-stage">
+        <img class="hero-back" src="images/hero-text-back.png" alt="A Taste of Northern Lights">
+        <img class="hero-latte float" style="--d:0.5s;--r:-2deg" src="images/hero-latte.png" alt="Iced tiramisu latte">
+        <img class="hero-outline" src="images/hero-text-outline.png" alt="" aria-hidden="true">
+        <img class="hero-tub float" style="--d:0s;--r:2deg" src="images/hero-tiramisu.png" alt="Classic tiramisu tub">
+      </section>
+
+      <!-- Crafted for Cravings -->
+      <section class="sec feature">
+        <div class="feature-text">
+          <h2>Crafted for cravings</h2>
+          <p>Handcrafted daily with rich mascarpone cream, bold espresso, and delicate sponge layers that melt effortlessly on your tongue. From timeless Classic and earthy Matcha to fresh Strawberry, sweet Mango, and spiced Lotus Biscoff, every chilled tub is carefully crafted for a moment of pure delight.</p>
+          <a class="btn" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">BUY NOW</a>
+        </div>
+        <div class="feature-img">
+          <img src="images/tiramisu-bundle.png" alt="Tiramisu tubs in five flavors" loading="lazy" decoding="async">
+        </div>
+      </section>
+
+      <!-- Sip of the North -->
+      <section class="sec feature reverse">
+        <div class="feature-img">
+          <img src="images/latte-bundle.png" alt="Iced tiramisu lattes in five flavors" loading="lazy" decoding="async">
+        </div>
+        <div class="feature-text">
+          <h2>Sip of the north</h2>
+          <p>Brewed to perfection with bold espresso, chilled milk, and a velvety crown of mascarpone cream. From timeless Classic and earthy Matcha to fresh Strawberry, sweet Mango, and spiced Lotus Biscoff, every iced tiramisu latte is layered and poured fresh for a smooth, indulgent pick-me-up.</p>
+          <a class="btn" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">BUY NOW</a>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section class="sec reviews">
+        <img class="reviews-heading" src="images/reviews-heading.png" alt="Customer Reviews" loading="lazy" decoding="async">
+        <div class="reviews-grid">
+          <img src="images/review-1.png" alt="Customer review 1" loading="lazy" decoding="async">
+          <img src="images/review-2.png" alt="Customer review 2" loading="lazy" decoding="async">
+          <img src="images/review-3.png" alt="Customer review 3" loading="lazy" decoding="async">
+          <img src="images/review-4.png" alt="Customer review 4" loading="lazy" decoding="async">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script>
+    const contactBtn = document.getElementById('contactBtn');
+    const contactMenu = document.getElementById('contactMenu');
+
+    if (contactBtn && contactMenu) {
+      contactBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = contactMenu.classList.toggle('open');
+        contactBtn.setAttribute('aria-expanded', isOpen);
+      });
+
+      document.addEventListener('click', () => {
+        contactMenu.classList.remove('open');
+        contactBtn.setAttribute('aria-expanded', 'false');
+      });
+    }
+  </script>
+</body>
+</html>

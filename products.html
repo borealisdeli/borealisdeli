@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | Borealis Deli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antic&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <div class="page-canvas page-products">
+    <div class="shooting-star"></div>
+    <!-- Top Navbar -->
+    <header class="nav">
+      <div class="nav-side">
+        <a href="index.html">HOME</a>
+        <i class="nav-line"></i>
+        <a href="products.html">PRODUCTS</a>
+        <i class="nav-line"></i>
+      </div>
+      <a class="logo" href="index.html"><img src="images/logo.png" alt="Borealis Deli"></a>
+      <div class="nav-side">
+        <i class="nav-line"></i>
+        <a href="about.html">ABOUT US</a>
+        <i class="nav-line"></i>
+        <div class="dd">
+          <button type="button" id="cb" aria-expanded="false" aria-controls="cm">CONTACT</button>
+          <div class="menu" id="cm">
+            <a href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <span class="off" aria-disabled="true">Instagram<small>Coming soon</small></span>
+            <span class="off" aria-disabled="true">TikTok<small>Coming soon</small></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero (Locked Layer Stack) -->
+      <section class="products-hero">
+        <img class="ph-back" src="images/products-text-back.png" alt="Our Products">
+        <img class="ph-bundle float" style="--d:0.2s;--r:0deg" src="images/products-hero-bundle.png" alt="Borealis Deli products">
+        <img class="ph-outline" src="images/products-text-outline.png" alt="" aria-hidden="true">
+      </section>
+
+      <!-- Tiramisu -->
+      <div class="tubs-stage">
+        <img class="tiramisu-side-heading" src="images/heading-tiramisu.png" alt="Tiramisu" loading="lazy" decoding="async">
+
+        <!-- Classic Tiramisu -->
+        <div class="tub-item" data-flavor="classic" style="--x: 6%; --y: 10%; --w: 29%; --d: 0s;">
+          <div class="tub-pair">
+            <img class="top" src="images/tiramisu-classic-top.png" alt="Classic Tiramisu top" loading="lazy" decoding="async">
+            <img class="side" src="images/tiramisu-classic-side.png" alt="Classic Tiramisu side" loading="lazy" decoding="async">
+          </div>
+          <div class="tub-card">
+            <h4>CLASSIC TIRAMISU</h4>
+            <div class="card-price">₱___</div>
+            <p>Our timeless signature layers bold espresso-soaked sponge with rich mascarpone cream and a velvety dusting of dark cocoa for a smooth, classic indulgence.</p>
+            <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Matcha -->
+        <div class="tub-item" data-flavor="matcha" style="--x: 35.5%; --y: 4%; --w: 29%; --d: -1.5s;">
+          <div class="tub-pair">
+            <img class="top" src="images/tiramisu-matcha-top.png" alt="Matcha Tiramisu top" loading="lazy" decoding="async">
+            <img class="side" src="images/tiramisu-matcha-side.png" alt="Matcha Tiramisu side" loading="lazy" decoding="async">
+          </div>
+          <div class="tub-card">
+            <h4>MATCHA TIRAMISU</h4>
+            <div class="card-price">₱___</div>
+            <p>Earthy ceremonial-grade matcha blended into silky mascarpone cream over delicate espresso-kissed sponge, finished with a vibrant green tea dusting for balanced sweetness.</p>
+            <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Strawberry -->
+        <div class="tub-item" data-flavor="strawberry" style="--x: 65%; --y: 10%; --w: 29%; --d: -3s;">
+          <div class="tub-pair">
+            <img class="top" src="images/tiramisu-strawberry-top.png" alt="Strawberry Tiramisu top" loading="lazy" decoding="async">
+            <img class="side" src="images/tiramisu-strawberry-side.png" alt="Strawberry Tiramisu side" loading="lazy" decoding="async">
+          </div>
+          <div class="tub-card">
+            <h4>STRAWBERRY TIRAMISU</h4>
+            <div class="card-price">₱___</div>
+            <p>Sweet, juicy fresh strawberries layered over fluffy mascarpone cream and soft sponge, crowned with light cocoa for a bright, fruity twist on tradition.</p>
+            <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Mango -->
+        <div class="tub-item" data-flavor="mango" style="--x: 19%; --y: 48%; --w: 29%; --d: -2.2s;">
+          <div class="tub-pair">
+            <img class="top" src="images/tiramisu-mango-top.png" alt="Mango Tiramisu top" loading="lazy" decoding="async">
+            <img class="side" src="images/tiramisu-mango-side.png" alt="Mango Tiramisu side" loading="lazy" decoding="async">
+          </div>
+          <div class="tub-card">
+            <h4>MANGO TIRAMISU</h4>
+            <div class="card-price">₱___</div>
+            <p>Sun-ripened tropical mango slices nestled atop velvety mascarpone cream and tender sponge layers, delivering a refreshing, chilled burst of sunshine in every spoonful.</p>
+            <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Lotus Biscoff -->
+        <div class="tub-item" data-flavor="biscoff" style="--x: 52%; --y: 48%; --w: 29%; --d: -4s;">
+          <div class="tub-pair">
+            <img class="top" src="images/tiramisu-biscoff-top.png" alt="Biscoff Tiramisu top" loading="lazy" decoding="async">
+            <img class="side" src="images/tiramisu-biscoff-side.png" alt="Biscoff Tiramisu side" loading="lazy" decoding="async">
+          </div>
+          <div class="tub-card">
+            <h4>LOTUS BISCOFF</h4>
+            <div class="card-price">₱___</div>
+            <p>Caramelized Lotus Biscoff cookie crumbles swirled into creamy mascarpone and espresso-dipped sponge, topped with a crisp biscuit for a warm, spiced crunch.</p>
+            <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tiramisu Latte -->
+      <div class="lattes-stage">
+        <img class="latte-side-heading" src="images/heading-latte.png" alt="Tiramisu Latte" loading="lazy" decoding="async">
+
+        <div class="lattes-row">
+          <!-- Classic Latte -->
+          <div class="latte-item" data-flavor="classic">
+            <div class="latte-cup">
+              <img src="images/latte-classic.png" alt="Classic Tiramisu Latte" loading="lazy" decoding="async">
+            </div>
+            <div class="tub-card">
+              <h4>CLASSIC TIRAMISU LATTE</h4>
+              <div class="card-price">₱140</div>
+              <p>Bold espresso, chilled milk, mascarpone foam, and a dusting of cocoa.</p>
+              <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+            </div>
+          </div>
+
+          <!-- Strawberry Latte -->
+          <div class="latte-item" data-flavor="strawberry">
+            <div class="latte-cup">
+              <img src="images/latte-strawberry.png" alt="Strawberry Tiramisu Latte" loading="lazy" decoding="async">
+            </div>
+            <div class="tub-card">
+              <h4>STRAWBERRY TIRAMISU LATTE</h4>
+              <div class="card-price">₱155</div>
+              <p>Creamy iced latte layered with fresh strawberry compote and mascarpone cream.</p>
+              <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+            </div>
+          </div>
+
+          <!-- Mango Latte -->
+          <div class="latte-item" data-flavor="mango">
+            <div class="latte-cup">
+              <img src="images/latte-mango.png" alt="Mango Tiramisu Latte" loading="lazy" decoding="async">
+            </div>
+            <div class="tub-card">
+              <h4>MANGO TIRAMISU LATTE</h4>
+              <div class="card-price">₱155</div>
+              <p>Smooth espresso and milk topped with sweet mango and velvety mascarpone.</p>
+              <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+            </div>
+          </div>
+
+          <!-- Biscoff Latte -->
+          <div class="latte-item" data-flavor="biscoff">
+            <div class="latte-cup">
+              <img src="images/latte-biscoff.png" alt="Lotus Biscoff Latte" loading="lazy" decoding="async">
+            </div>
+            <div class="tub-card">
+              <h4>LOTUS BISCOFF LATTE</h4>
+              <div class="card-price">₱165</div>
+              <p>Spiced caramel Biscoff swirled with espresso, milk, and mascarpone cream.</p>
+              <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+            </div>
+          </div>
+
+          <!-- Matcha Latte -->
+          <div class="latte-item" data-flavor="matcha">
+            <div class="latte-cup">
+              <img src="images/latte-matcha.png" alt="Matcha Tiramisu Latte" loading="lazy" decoding="async">
+            </div>
+            <div class="tub-card">
+              <h4>MATCHA TIRAMISU LATTE</h4>
+              <div class="card-price">₱155</div>
+              <p>Ceremonial matcha meets chilled milk, espresso, and rich mascarpone foam.</p>
+              <a class="btn-order" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="more-soon">…and more products to follow !!</p>
+    </main>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mn">
+    <div class="modal-card">
+      <button class="modal-close" id="mx" aria-label="Close">&times;</button>
+      <img id="mi" src="" alt="">
+      <div class="modal-info">
+        <h3 id="mn"></h3>
+        <div class="modal-price" id="mp"></div>
+        <p id="md"></p>
+        <a class="btn" href="https://www.facebook.com/profile.php?id=61583820044367" target="_blank" rel="noopener">ORDER NOW</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script>
+    const cb = document.getElementById('cb');
+    const cm = document.getElementById('cm');
+
+    if (cb && cm) {
+      cb.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = cm.classList.toggle('open');
+        cb.setAttribute('aria-expanded', isOpen);
+      });
+
+      document.addEventListener('click', () => {
+        cm.classList.remove('open');
+        cb.setAttribute('aria-expanded', 'false');
+      });
+    }
+  </script>
+</body>
+</html>
