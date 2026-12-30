@@ -722,6 +722,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Mobile */
+/*
 @media (max-width: 760px) {
   .page-home, .page-products {
     background-size: cover;
@@ -766,6 +767,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 480px) {
   .reviews-grid { grid-template-columns: 1fr; }
 }
+*/
 
 /* ===== Real Twinkling Starfield Layer (Masked from Top Bar & Mountains) ===== */
 .stars-layer {
