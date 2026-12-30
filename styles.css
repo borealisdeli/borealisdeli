@@ -1036,7 +1036,8 @@ a { color: inherit; text-decoration: none; }
 }
 ::-webkit-scrollbar-thumb:hover { background: #FCE588; }
 
-/* About Mobile */
+/* Mobile */
+/*
 @media (max-width: 760px) {
   .page-about {
     background-size: cover;
@@ -1049,3 +1050,4 @@ a { color: inherit; text-decoration: none; }
   }
   .about-text p { margin: 0 auto 18px; }
 }
+*/
