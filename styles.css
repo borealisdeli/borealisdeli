@@ -721,6 +721,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Mobile */
+/*
 @media (max-width: 760px) {
   .page-home, .page-products {
     background-size: cover;
@@ -765,6 +766,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 480px) {
   .reviews-grid { grid-template-columns: 1fr; }
 }
+*/
 
 /* ===== Real Twinkling Starfield Layer (Masked from Top Bar & Mountains) ===== */
 .stars-layer {
@@ -792,7 +794,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Keep all page content cleanly above the twinkling stars */
-.page-canvas > *:not(.stars-layer):not(.nav) {
+.page-canvas > *:not(.stars-layer):not(.nav):not(.site-footer) {
   position: relative;
   z-index: 2;
 }
@@ -1034,7 +1036,6 @@ a { color: inherit; text-decoration: none; }
   border-radius: 99px;
 }
 ::-webkit-scrollbar-thumb:hover { background: #FCE588; }
-}
 
 /* ===== Live Footer Overlay (Covers baked-in background text) ===== */
 .site-footer {
@@ -1054,6 +1055,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* About Mobile */
+/*
 @media (max-width: 760px) {
   .page-about {
     background-size: cover;
@@ -1066,3 +1068,4 @@ a { color: inherit; text-decoration: none; }
   }
   .about-text p { margin: 0 auto 18px; }
 }
+*/
